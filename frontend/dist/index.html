@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="vi" class="professional light" data-ui-scale="auto" data-layout-mode="auto">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="light dark" />
+    <link rel="icon" type="image/svg+xml" href="/icon.svg?v=2" />
+    <link rel="shortcut icon" type="image/svg+xml" href="/icon.svg?v=2" />
+    <title>Vietnamese Voice RAG Copilot</title>
+    <script>
+      (function () {
+        try {
+          var t = localStorage.getItem('telesale_ui_theme_v2') || 'professional';
+          var root = document.documentElement;
+          var meta = document.querySelector('meta[name="color-scheme"]');
+          root.classList.remove('light', 'dark', 'professional');
+          if (t === 'dark') {
+            root.classList.add('dark');
+            root.style.colorScheme = 'dark';
+            if (meta) meta.setAttribute('content', 'dark');
+          } else if (t === 'light') {
+            root.classList.add('light');
+            root.style.colorScheme = 'light';
+            if (meta) meta.setAttribute('content', 'light');
+          } else if (t === 'system') {
+            var sysLight =
+              window.matchMedia &&
+              window.matchMedia('(prefers-color-scheme: light)').matches;
+            root.classList.add(sysLight ? 'light' : 'dark');
+            root.style.colorScheme = sysLight ? 'light' : 'dark';
+            if (meta) meta.setAttribute('content', 'light dark');
+          } else {
+            root.classList.add('professional', 'light');
+            root.style.colorScheme = 'light';
+            if (meta) meta.setAttribute('content', 'light');
+          }
+          var s = localStorage.getItem('telesale_ui_scale') || 'auto';
+          if (s === 'auto' || s === 'compact' || s === 'normal' || s === 'large') {
+            root.setAttribute('data-ui-scale', s);
+          }
+          var lm = localStorage.getItem('telesale_ui_layout_mode') || 'auto';
+          if (lm === 'auto' || lm === 'cockpit' || lm === 'scroll') {
+            root.setAttribute('data-layout-mode', lm);
+          }
+        } catch (e) {}
+      })();
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&family=JetBrains+Mono:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script type="module" crossorigin src="/assets/index-BEUNmL8z.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-BeOYUuG4.css">
+  </head>
+  <body class="antialiased">
+    <div id="root"></div>
+  </body>
+</html>

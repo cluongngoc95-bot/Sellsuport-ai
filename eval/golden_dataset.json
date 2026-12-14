@@ -1,0 +1,107 @@
+[
+  {
+    "id": "eval_01",
+    "category": "objection_price",
+    "query": "Chi phí gói này hơi cao so với ngân sách quý này bên anh.",
+    "ground_truth_doc_id": "gia_cao",
+    "expected_keywords": ["chi phí", "ngân sách", "Starter", "14 ngày"]
+  },
+  {
+    "id": "eval_02",
+    "category": "objection_competitor",
+    "query": "Bên chị đang dùng phần mềm CRM của đơn vị khác ổn định rồi.",
+    "ground_truth_doc_id": "dang_dung_ben_khac",
+    "expected_keywords": ["hệ thống", "Voice RAG", "Excel", "CRM"]
+  },
+  {
+    "id": "eval_03",
+    "category": "objection_security",
+    "query": "Bên anh lo ngại rò rỉ dữ liệu khách hàng khi kết nối hệ thống bên ngoài.",
+    "ground_truth_doc_id": "bao_mat_du_lieu",
+    "expected_keywords": ["bảo mật", "Local", "SQLite", "Docker"]
+  },
+  {
+    "id": "eval_04",
+    "category": "objection_busy",
+    "query": "Anh đang họp dở ngoài đường không tiện nghe, lúc khác gọi lại nhé.",
+    "ground_truth_doc_id": "dang_ban",
+    "expected_keywords": ["khung giờ", "gọi lại", "email"]
+  },
+  {
+    "id": "eval_05",
+    "category": "objection_followup",
+    "query": "Em cứ gửi báo giá và tài liệu qua email để anh xem trước.",
+    "ground_truth_doc_id": "gui_tai_lieu",
+    "expected_keywords": ["email", "tài liệu", "case study"]
+  },
+  {
+    "id": "eval_06",
+    "category": "objection_no_need",
+    "query": "Hiện tại công ty anh ko có nhu cầu triển khai giải pháp mới đâu.",
+    "ground_truth_doc_id": "khong_nhu_cau",
+    "expected_keywords": ["nhu cầu", "demo", "mở rộng"]
+  },
+  {
+    "id": "eval_07",
+    "category": "objection_onboarding",
+    "query": "Cài đặt và đào tạo đội ngũ nhân viên mới mất bao lâu thì chạy được?",
+    "ground_truth_doc_id": "thoi_gian_trien_khai",
+    "expected_keywords": ["30 phút", "Excel", "Mock"]
+  },
+  {
+    "id": "eval_08",
+    "category": "objection_hard_reject",
+    "query": "Thôi anh không mua đâu, xóa số đừng gọi làm phiền nữa nhé.",
+    "ground_truth_doc_id": "tu_choi_thang",
+    "expected_keywords": ["xin lỗi", "Không nhu cầu", "ngừng liên hệ"]
+  },
+  {
+    "id": "eval_09",
+    "category": "product_api",
+    "query": "Hệ thống có hỗ trợ tích hợp REST API hoặc webhook với ERP nội bộ không?",
+    "ground_truth_doc_id": "faq_api_integration",
+    "expected_keywords": ["REST API", "webhook", "CRM", "CORS"]
+  },
+  {
+    "id": "eval_10",
+    "category": "product_security",
+    "query": "Hệ thống che giấu PII số điện thoại trong log và chạy Docker non-root thế nào?",
+    "ground_truth_doc_id": "faq_security_compliance",
+    "expected_keywords": ["log", "PII", "Docker", "127.0.0.1"]
+  },
+  {
+    "id": "eval_11",
+    "category": "product_pricing",
+    "query": "Sự khác nhau giữa gói Starter, Growth và gói Enterprise on-premise là gì?",
+    "ground_truth_doc_id": "faq_pricing_tiers",
+    "expected_keywords": ["Starter", "Growth", "Enterprise", "on-premise"]
+  },
+  {
+    "id": "eval_12",
+    "category": "product_stt",
+    "query": "Chế độ nhận dạng giọng nói Browser Web Speech, Silero VAD và Mock hoạt động ra sao?",
+    "ground_truth_doc_id": "faq_stt_accuracy",
+    "expected_keywords": ["Web Speech", "Silero VAD", "Mock"]
+  },
+  {
+    "id": "eval_13",
+    "category": "product_sla",
+    "query": "Cam kết SLA hỗ trợ kỹ thuật và đào tạo triển khai ban đầu như thế nào?",
+    "ground_truth_doc_id": "faq_onboarding_sla",
+    "expected_keywords": ["30 phút", "SLA", "4 giờ"]
+  },
+  {
+    "id": "eval_14",
+    "category": "product_sync",
+    "query": "Khi xuất file xlsx từ SQLite WAL có giữ nguyên công thức Excel không?",
+    "ground_truth_doc_id": "faq_excel_sqlite_sync",
+    "expected_keywords": ["SQLite", "WAL", "xlsx", "công thức"]
+  },
+  {
+    "id": "eval_15",
+    "category": "product_trial",
+    "query": "Bên mình có chính sách dùng thử miễn phí 14 ngày không ràng buộc hợp đồng không?",
+    "ground_truth_doc_id": "faq_trial_policy",
+    "expected_keywords": ["14 ngày", "miễn phí", "5MB"]
+  }
+]

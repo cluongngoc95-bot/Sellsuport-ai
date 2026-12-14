@@ -1,0 +1,10 @@
+[project]
+name = "vietnamese-voice-rag-copilot"
+version = "1.0.0"
+description = "Real-time Vietnamese Voice RAG Copilot with Hybrid STT, Hybrid Search Battlecards, and Automated Evaluation"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+pythonpath = [".", "backend"]
+testpaths = ["tests"]
+addopts = "-ra"

@@ -1,0 +1,86 @@
+[
+  {
+    "id": "faq_api_integration",
+    "category": "general",
+    "title": "Tích hợp API REST, Webhook & CRM bên thứ ba",
+    "content": "Hệ thống cung cấp chuẩn REST API FastAPI và OpenAPI schema giúp đồng bộ dữ liệu khách hàng, nhật ký cuộc gọi và kết quả phân tích JSON sau cuộc gọi với CRM/ERP nội bộ qua webhook hoặc đồng bộ định kỳ. Hỗ trợ xác thực token qua biến môi trường và giới hạn CORS chặt chẽ theo tên miền cho phép.",
+    "tags": ["api", "webhook", "crm", "erp", "tích hợp"]
+  },
+  {
+    "id": "faq_security_compliance",
+    "category": "general",
+    "title": "Kiến trúc bảo mật, lọc PII và kiểm soát dữ liệu nội bộ",
+    "content": "Mọi log hệ thống đều đi qua bộ lọc che giấu số điện thoại, địa chỉ email, Bearer token và API key trước khi ghi ra stdout hoặc file log. Hệ thống hỗ trợ triển khai Docker không dùng quyền root, gắn cổng nội bộ localhost 127.0.0.1 và ẩn chi tiết stack trace khi chạy môi trường production.",
+    "tags": ["bảo mật", "pii", "docker", "production", "quyền riêng tư"]
+  },
+  {
+    "id": "faq_pricing_tiers",
+    "category": "offers",
+    "title": "Chính sách gói dịch vụ Starter, Growth và Enterprise",
+    "content": "Gói Starter phù hợp nhóm 5-15 nhân sự với đầy đủ Hybrid STT và Battlecards theo thời gian thực. Gói Growth bổ sung chấm điểm khách hàng tiềm năng bằng Machine Learning và tóm tắt hậu kỳ tự động. Gói Enterprise hỗ trợ triển khai on-premise bằng Docker, tùy biến bộ dữ liệu đánh giá RAG và SLA hỗ trợ kỹ thuật riêng.",
+    "tags": ["bảng giá", "gói cước", "starter", "enterprise", "chi phí"]
+  },
+  {
+    "id": "faq_stt_accuracy",
+    "category": "scripts",
+    "title": "Cơ chế Hybrid STT 3 chế độ cho tiếng Việt",
+    "content": "Pipeline nhận dạng giọng nói hỗ trợ 3 chế độ linh hoạt: Browser Web Speech API không cần cài đặt phần cứng, Local Lightweight STT kết hợp Silero VAD xử lý ngoại tuyến bảo mật cao, và Mock Transcript Demo cho phép kiểm thử kịch bản tức thì không cần micro hay thiết bị Android ADB.",
+    "tags": ["stt", "giọng nói", "silero vad", "web speech", "mock"]
+  },
+  {
+    "id": "faq_onboarding_sla",
+    "category": "general",
+    "title": "Quy trình triển khai 30 phút và cam kết hỗ trợ SLA",
+    "content": "Doanh nghiệp có thể nạp trực tiếp file Excel khách hàng hiện có để hệ thống tự động ánh xạ cột và khởi tạo danh sách gọi trong dưới 30 phút. Đội ngũ kỹ thuật hỗ trợ đào tạo 1-1 cho quản lý bán hàng và cam kết thời gian phản hồi sự cố trong 4 giờ làm việc.",
+    "tags": ["triển khai", "sla", "đào tạo", "onboarding", "hỗ trợ"]
+  },
+  {
+    "id": "faq_excel_sqlite_sync",
+    "category": "general",
+    "title": "Đồng bộ hai chiều SQLite WAL và file Excel bảo toàn công thức",
+    "content": "Dữ liệu cuộc gọi được ghi vào SQLite ở chế độ WAL giúp truy xuất nhanh và an toàn đồng thời, sau đó đồng bộ ngược ra file .xlsx thông qua openpyxl mà không làm mất định dạng màu sắc hay công thức Excel có sẵn. Hệ thống kiểm tra hash tệp nguồn để cảnh báo xung đột trước khi ghi đè và tự động tạo bản sao lưu.",
+    "tags": ["sqlite", "wal", "excel", "xlsx", "công thức", "đồng bộ"]
+  },
+  {
+    "id": "faq_trial_policy",
+    "category": "offers",
+    "title": "Chính sách dùng thử miễn phí 14 ngày không ràng buộc",
+    "content": "Khách hàng doanh nghiệp mới được trải nghiệm miễn phí toàn bộ tính năng Voice RAG Copilot trong 14 ngày đầu tiên với dữ liệu mẫu hoặc file danh sách tối đa 5MB. Không yêu cầu cam kết hợp đồng dài hạn trong thời gian dùng thử và hỗ trợ xuất toàn bộ ghi chú cuộc gọi ra file Excel.",
+    "tags": ["dùng thử", "14 ngày", "miễn phí", "trial"]
+  },
+  {
+    "id": "faq_bluetooth_adb_bridge",
+    "category": "general",
+    "title": "Cầu nối âm thanh Bluetooth HFP và Android ADB cho cuộc gọi thật",
+    "content": "Hệ thống ghép nối trực tiếp với smartphone thật qua chuẩn Bluetooth Hands-Free Profile (HFP/mSBC) trên PipeWire hoặc hỗ trợ kích hoạt quay số dự phòng qua Android ADB (Type-C / Wi-Fi). Nhờ thu trực tiếp luồng thoại hai chiều thay vì thu loa ngoài, giọng khách hàng sạch tạp âm hơn và không làm gián đoạn thao tác nghe gọi quen thuộc của nhân viên.",
+    "tags": ["bluetooth", "hfp", "adb", "android", "pipewire", "điện thoại thật"]
+  },
+  {
+    "id": "faq_roi_productivity",
+    "category": "offers",
+    "title": "Hiệu quả ROI: Giảm thời gian hậu kỳ và rút ngắn đào tạo nhân sự mới",
+    "content": "Thực tế triển khai B2B cho thấy nhân viên tư vấn tiết kiệm khoảng 30% thời gian ghi chép báo cáo sau cuộc gọi nhờ tự động tóm tắt, đồng thời rút ngắn 50% thời gian đào tạo nhân viên mới vì hệ thống bật sẵn thẻ gợi ý xử lý từ chối dưới 300ms ngay khi khách nêu băn khoăn.",
+    "tags": ["roi", "hiệu quả", "báo cáo", "tiết kiệm thời gian", "nhân viên mới", "trình sếp"]
+  },
+  {
+    "id": "faq_vietnamese_dialects_vad",
+    "category": "scripts",
+    "title": "Xử lý giọng vùng miền Bắc Trung Nam và bù sai lệch chính tả STT",
+    "content": "Bộ Hybrid RAG sử dụng tìm kiếm song song giữa văn bản giữ dấu (trọng số 0.65) và văn bản bỏ dấu tiếng Việt (trọng số 0.35) kết hợp phân loại ý định bằng Machine Learning TF-IDF char n-gram. Do đó kể cả khi nhận dạng giọng nói vùng miền hoặc môi trường ồn bị nhầm dấu thanh nhẹ, hệ thống vẫn nhận đúng ý định và bật đúng thẻ tư vấn.",
+    "tags": ["vùng miền", "bắc trung nam", "tiếng ồn", "bỏ dấu", "chính xác", "độ trễ"]
+  },
+  {
+    "id": "faq_multi_industry_kb",
+    "category": "general",
+    "title": "Tùy biến kho tri thức RAG cho từng ngành B2B và đội ngũ quy mô nhỏ",
+    "content": "Kho tri thức RAG hỗ trợ nạp nhanh bộ kịch bản xử lý từ chối và FAQ riêng cho các ngành như Logistics, Bất động sản, SaaS, Fintech, Giáo dục hay Y tế/Thẩm mỹ. Nhóm quy mô nhỏ 3-15 nhân sự có thể dùng gói Starter với chi phí theo số lượng user thực tế và chỉnh sửa thẻ gợi ý trực tiếp trên giao diện không cần IT.",
+    "tags": ["ngành đặc thù", "bất động sản", "logistics", "fintech", "giáo dục", "team nhỏ", "starter"]
+  },
+  {
+    "id": "faq_decision_maker_pack",
+    "category": "offers",
+    "title": "Bộ tài liệu trình Ban Giám Đốc và lộ trình PoC 7-14 ngày",
+    "content": "Với khách hàng cần trình duyệt nội bộ hoặc hỏi ý kiến sếp, hệ thống cung cấp sẵn bản tóm tắt kiến trúc 1 trang, bảng so sánh chi phí theo từng giai đoạn triển khai và lộ trình chạy thử PoC 7-14 ngày đo trực tiếp tỷ lệ chốt lịch hẹn và thời gian xử lý sau cuộc gọi.",
+    "tags": ["trình sếp", "ban giám đốc", "poc", "duyệt nội bộ", "bảng so sánh", "tài liệu"]
+  }
+]

@@ -1,0 +1,58 @@
+services:
+  backend:
+    build:
+      context: .
+      dockerfile: Dockerfile
+      args:
+        HOST_UID: ${HOST_UID:-1000}
+        HOST_GID: ${HOST_GID:-1000}
+    container_name: voice-rag-copilot-backend
+    network_mode: host
+    env_file:
+      - path: .env.example
+        required: true
+      - path: .env
+        required: false
+    environment:
+      APP_ENV: ${APP_ENV:-production}
+      DEBUG: ${DEBUG:-false}
+      HOST: 127.0.0.1
+      PORT: 8000
+      ALLOWED_ORIGINS: ${ALLOWED_ORIGINS:-http://localhost:5173,http://127.0.0.1:5173}
+      TRUST_DOCKER_BRIDGE: "true"
+      EMBEDDING_PROVIDER: ${EMBEDDING_PROVIDER:-huggingface}
+      STT_DEFAULT_MODE: ${STT_DEFAULT_MODE:-mock_transcript}
+      DBUS_SYSTEM_BUS_ADDRESS: unix:path=/run/dbus/system_bus_socket
+      XDG_RUNTIME_DIR: /run/user/${HOST_UID:-1000}
+      DBUS_SESSION_BUS_ADDRESS: unix:path=/run/user/${HOST_UID:-1000}/bus
+    volumes:
+      - ./backend/app:/app/backend/app:ro
+      - copilot_data:/app/data/runtime
+      - /run/dbus:/run/dbus
+      - ${XDG_RUNTIME_DIR:-/run/user/1000}:/run/user/${HOST_UID:-1000}
+      - /sys/bus/usb/devices:/sys/bus/usb/devices:ro
+    command: ["uvicorn", "app.main:app", "--host", "127.0.0.1", "--port", "8000"]
+    security_opt:
+      - no-new-privileges:true
+      - apparmor:unconfined
+    restart: unless-stopped
+
+  frontend:
+    build:
+      context: .
+      dockerfile: frontend/Dockerfile
+    container_name: voice-rag-copilot-frontend
+    network_mode: host
+    environment:
+      VITE_API_PROXY_TARGET: http://127.0.0.1:8000
+    volumes:
+      - ./frontend/src:/app/frontend/src:ro
+    command: ["npm", "run", "dev", "--", "--host", "127.0.0.1", "--port", "5173"]
+    depends_on:
+      - backend
+    security_opt:
+      - no-new-privileges:true
+    restart: unless-stopped
+
+volumes:
+  copilot_data:

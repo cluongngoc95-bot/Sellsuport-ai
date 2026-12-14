@@ -1,0 +1,60 @@
+{
+  // Cấu hình Cloudflare Workers Free-Tier Ready (1 Worker phục vụ cả React UI + API + WebSocket DO)
+  "name": "vietnamese-voice-rag-copilot",
+  "main": "src/index.ts",
+  "compatibility_date": "2025-03-01",
+  "upload_source_maps": true,
+
+  // Phục vụ trực tiếp bản build của ../frontend/dist cùng domain (không lo CORS, không tốn Worker request cho file tĩnh)
+  "assets": {
+    "directory": "../frontend/dist",
+    "binding": "ASSETS",
+    "not_found_handling": "single-page-application",
+    "run_worker_first": ["/api/*", "/ws/*"]
+  },
+
+  // Durable Objects dùng SQLite backend (hỗ trợ gói Workers Free + WebSocket Hibernation API)
+  // Tự động tạo ngay khi chạy `npx wrangler deploy`, không cần điền ID thủ công
+  "durable_objects": {
+    "bindings": [
+      {
+        "name": "PHONE_SESSION",
+        "class_name": "PhoneSessionDO"
+      }
+    ]
+  },
+  "migrations": [
+    {
+      "tag": "v1",
+      "new_sqlite_classes": ["PhoneSessionDO"]
+    }
+  ],
+
+  // Cloudflare Workers AI (dùng @cf/baai/bge-m3 cho Dense Embedding tiếng Việt; tự động fallback về vi-ngram-hash nếu offline)
+  "ai": {
+    "binding": "AI"
+  },
+
+  "vars": {
+    "APP_ENV": "cloudflare",
+    "GEMINI_MODEL": "gemini-2.5-flash",
+    "GROQ_MODEL": "openai/gpt-oss-120b",
+    "GROQ_FAST_MODEL": "openai/gpt-oss-20b",
+    "EMBEDDING_MODEL": "@cf/baai/bge-m3"
+  }
+
+  // TÙY CHỌN MỞ RỘNG D1 TOÀN CỤC:
+  // Mặc định hệ thống đã lưu bền vững Leads, Call Logs & Battlecards vào SQLite bên trong PhoneSessionDO
+  // để bạn `npx wrangler deploy` chạy được NGAY LẬP TỨC mà không bị lỗi thiếu database_id.
+  // Khi muốn bật thêm Cloudflare D1 độc lập, chạy:
+  //   npx wrangler d1 create telesale_copilot_db
+  // rồi bỏ comment khối dưới đây, điền database_id và chạy `npm run d1:migrate:remote`:
+  //
+  // "d1_databases": [
+  //   {
+  //     "binding": "DB",
+  //     "database_name": "telesale_copilot_db",
+  //     "database_id": "<D1_DATABASE_ID_CUA_BAN>"
+  //   }
+  // ]
+}

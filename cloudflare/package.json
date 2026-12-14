@@ -1,0 +1,22 @@
+{
+  "name": "vietnamese-voice-rag-copilot-cloudflare",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Cloudflare Workers + Static Assets + Durable Objects + D1 + Workers AI target for Vietnamese Voice RAG Copilot",
+  "scripts": {
+    "build:frontend": "npm --prefix ../frontend run build",
+    "dev": "npm run build:frontend && wrangler dev",
+    "deploy": "npm run build:frontend && wrangler deploy",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "d1:migrate:local": "wrangler d1 execute telesale_copilot_db --local --file=./migrations/0001_init.sql",
+    "d1:migrate:remote": "wrangler d1 execute telesale_copilot_db --remote --file=./migrations/0001_init.sql"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^4.20250310.0",
+    "typescript": "^5.8.2",
+    "vitest": "^3.0.8",
+    "wrangler": "^4.4.0"
+  }
+}

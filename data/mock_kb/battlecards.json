@@ -1,0 +1,395 @@
+[
+  {
+    "id": "gia_cao",
+    "title": "Xử lý phản đối: Chi phí cao / Chưa duyệt ngân sách",
+    "color": "rose",
+    "keywords": [
+      "giá cao",
+      "cao quá",
+      "hơi cao",
+      "đắt quá",
+      "quá đắt",
+      "hơi đắt",
+      "giá đắt",
+      "đắt thế",
+      "mắc quá",
+      "quá mắc",
+      "hơi mắc",
+      "chi phí cao",
+      "chi phí lớn",
+      "nhiều tiền",
+      "tốn kém",
+      "vượt ngân sách",
+      "ngân sách hạn hẹp",
+      "chưa có ngân sách",
+      "không đủ ngân sách",
+      "giảm giá"
+    ],
+    "bullet_points": [
+      "Đồng cảm với bài toán tối ưu chi phí theo từng giai đoạn triển khai.",
+      "Đề xuất gói Starter dùng thử miễn phí 14 ngày hoặc chia nhỏ theo số lượng user thực tế.",
+      "Nhấn mạnh ROI: giảm 30% thời gian ghi chép hậu kỳ và tăng tỷ lệ chốt lịch hẹn."
+    ],
+    "next_question": "Hiện đội ngũ bên mình có bao nhiêu bạn thường xuyên gọi tư vấn để em tính đúng mức chi phí tối ưu nhất ạ?"
+  },
+  {
+    "id": "dang_dung_ben_khac",
+    "title": "Xử lý phản đối: Đang dùng giải pháp bên khác",
+    "color": "amber",
+    "keywords": [
+      "đang dùng bên khác",
+      "dùng bên khác",
+      "xài bên khác",
+      "đơn vị khác",
+      "nhà cung cấp khác",
+      "đối tác khác",
+      "có hệ thống rồi",
+      "có phần mềm rồi",
+      "có tổng đài rồi",
+      "đang dùng crm",
+      "ổn định rồi",
+      "đã có phần mềm"
+    ],
+    "bullet_points": [
+      "Không chê đối thủ; ghi nhận hệ thống hiện tại đã giải quyết tốt phần lưu trữ.",
+      "Định vị Copilot là lớp trợ lý giọng nói thời gian thực (Voice RAG) bổ trợ trực tiếp trên cuộc gọi.",
+      "Hỗ trợ xuất JSON đồng bộ qua API mà không cần thay thế hệ thống đang chạy."
+    ],
+    "next_question": "Với hệ thống hiện tại, đội sale bên mình có mất nhiều thời gian xử lý từ chối và tóm tắt lại sau mỗi cuộc gọi không ạ?"
+  },
+  {
+    "id": "bao_mat_du_lieu",
+    "title": "Xử lý lo ngại: Bảo mật dữ liệu & Quyền riêng tư",
+    "color": "violet",
+    "keywords": [
+      "bảo mật",
+      "rò rỉ dữ liệu",
+      "rò rỉ thông tin",
+      "lộ dữ liệu",
+      "lộ thông tin",
+      "mất dữ liệu",
+      "an toàn thông tin",
+      "an toàn dữ liệu",
+      "quyền riêng tư",
+      "dữ liệu khách hàng",
+      "on premise",
+      "offline",
+      "tuân thủ"
+    ],
+    "bullet_points": [
+      "Hỗ trợ chế độ Local STT và tự động che thông tin nhạy cảm (PII: SĐT, Email, API Key) trước khi ghi log.",
+      "Dữ liệu lưu cục bộ có kiểm soát truy cập, không gửi dữ liệu thô ra bên ngoài khi chạy chế độ nội bộ.",
+      "Triển khai Docker Compose non-root, khóa chặt cổng loopback và kiểm soát CORS nghiêm ngặt."
+    ],
+    "next_question": "Bên mình có yêu cầu triển khai toàn bộ dữ liệu âm thanh và transcript ngay trên máy chủ nội bộ (On-Premise) không ạ?"
+  },
+  {
+    "id": "dang_ban",
+    "title": "Khách hàng đang bận / Hẹn gọi lại sau",
+    "color": "blue",
+    "keywords": [
+      "đang bận",
+      "bận rồi",
+      "bận quá",
+      "hơi bận",
+      "đang họp",
+      "bận họp",
+      "ngoài đường",
+      "đang lái xe",
+      "gọi lại sau",
+      "gọi lại nhé",
+      "lúc khác gọi",
+      "để lúc khác",
+      "không tiện nghe"
+    ],
+    "bullet_points": [
+      "Tôn trọng thời gian của khách hàng, xin phép kết thúc cuộc gọi gọn trong 15 giây.",
+      "Chốt một khung giờ cụ thể (sáng mai 9h30 hoặc chiều nay 15h) để tránh gọi làm phiền.",
+      "Xin phép gửi trước bản tóm tắt 1 trang để khách xem nhanh khi rảnh."
+    ],
+    "next_question": "Dạ vậy khoảng 9h30 sáng mai hoặc 15h chiều nay em xin phép gọi lại trao đổi 2 phút với anh/chị nhé?"
+  },
+  {
+    "id": "gui_tai_lieu",
+    "title": "Khách đề nghị gửi tài liệu / bảng giá qua Email",
+    "color": "emerald",
+    "keywords": [
+      "gửi tài liệu",
+      "gửi email",
+      "gửi mail",
+      "qua email",
+      "qua mail",
+      "gửi zalo",
+      "qua zalo",
+      "gửi báo giá",
+      "gửi bảng giá",
+      "xin báo giá",
+      "bảng giá",
+      "gửi thông tin",
+      "xem trước",
+      "tham khảo trước",
+      "gửi slide",
+      "case study"
+    ],
+    "bullet_points": [
+      "Xác nhận kênh nhận (Email/Zalo) và hỏi rõ 1 điểm khách hàng quan tâm nhất.",
+      "Gửi tài liệu tóm tắt 1 trang đúng ngành nghề kèm case study thực tế để tăng tỷ lệ phản hồi.",
+      "Hẹn lịch gọi ngắn 3 phút sau 24 giờ để giải đáp câu hỏi phát sinh."
+    ],
+    "next_question": "Để em gửi đúng phần anh/chị cần nhất, bên mình đang ưu tiên xem bảng giá chi tiết hay luồng kỹ thuật tích hợp ạ?"
+  },
+  {
+    "id": "khong_nhu_cau",
+    "title": "Xử lý phản đối: Chưa có nhu cầu lúc này",
+    "color": "slate",
+    "keywords": [
+      "không có nhu cầu",
+      "chưa có nhu cầu",
+      "không nhu cầu",
+      "chưa cần",
+      "không cần",
+      "chưa quan tâm",
+      "không quan tâm",
+      "chưa dùng",
+      "đang ổn rồi"
+    ],
+    "bullet_points": [
+      "Ghi nhận nhẹ nhàng, tránh tranh luận hay ép bán ngay lập tức.",
+      "Đặt một câu hỏi mở ngắn về kế hoạch mở rộng hoặc điểm nghẽn hiện tại trong quý tới.",
+      "Xin phép gửi thông tin bản demo để khách lưu tham khảo khi cần."
+    ],
+    "next_question": "Dạ em hiểu ạ; không biết trong quý tới bên mình có kế hoạch mở rộng đội tư vấn hay chuẩn hóa quy trình chăm sóc khách không ạ?"
+  },
+  {
+    "id": "thoi_gian_trien_khai",
+    "title": "Giải đáp: Thời gian triển khai & Đào tạo đội ngũ",
+    "color": "cyan",
+    "keywords": [
+      "triển khai mất bao lâu",
+      "triển khai bao lâu",
+      "mất bao lâu",
+      "cài đặt lâu không",
+      "bao lâu chạy được",
+      "đào tạo",
+      "hướng dẫn sử dụng",
+      "khó dùng",
+      "phức tạp",
+      "tích hợp",
+      "onboarding"
+    ],
+    "bullet_points": [
+      "Khởi tạo nhanh trong 30 phút bằng Docker Compose, kết nối điện thoại qua Bluetooth HFP ngay lập tức.",
+      "Giao diện trực quan 1 màn hình duy nhất, nhân sự mới làm quen chỉ trong 15 phút.",
+      "Tự động gợi ý thẻ xử lý từ chối thời gian thực nên giảm 50% thời gian đào tạo nhân viên mới."
+    ],
+    "next_question": "Hiện đội ngũ bên mình có khoảng bao nhiêu nhân sự để em đề xuất lộ trình hướng dẫn nhanh gọn nhất ạ?"
+  },
+  {
+    "id": "tu_choi_thang",
+    "title": "Khách từ chối thẳng / Yêu cầu ngừng liên hệ",
+    "color": "red",
+    "keywords": [
+      "đừng gọi nữa",
+      "đừng gọi lại",
+      "đừng gọi",
+      "không mua đâu",
+      "không mua",
+      "từ chối",
+      "xóa số",
+      "chặn số",
+      "làm phiền",
+      "ngừng gọi",
+      "ngừng liên hệ"
+    ],
+    "bullet_points": [
+      "Xin lỗi lịch sự ngay lập tức vì đã làm phiền thời gian của khách hàng.",
+      "Cam kết cập nhật trạng thái ngừng liên hệ để hệ thống không gọi lặp lại.",
+      "Kết thúc cuộc gọi chuyên nghiệp, giữ hình ảnh thương hiệu tích cực."
+    ],
+    "next_question": "Dạ em thành thật xin lỗi đã làm phiền anh/chị, em xin phép ghi nhận ngừng liên hệ ngay ạ. Chúc anh/chị một ngày làm việc hiệu quả!"
+  },
+  {
+    "id": "hoi_y_kien_sep",
+    "title": "Xử lý phản đối: Cần hỏi ý kiến sếp / Duyệt nội bộ",
+    "color": "amber",
+    "keywords": [
+      "hỏi sếp",
+      "hỏi ý kiến sếp",
+      "hỏi lại sếp",
+      "trình sếp",
+      "báo cáo sếp",
+      "xin ý kiến",
+      "họp nội bộ",
+      "hỏi giám đốc",
+      "trình ban giám đốc",
+      "không tự quyết",
+      "chưa tự quyết",
+      "chờ duyệt",
+      "phòng mua hàng"
+    ],
+    "bullet_points": [
+      "Xác nhận điểm sếp quan tâm nhất (ROI, chi phí hay bảo mật) để chuẩn bị tài liệu đúng trọng tâm.",
+      "Gửi bản tóm tắt 1 trang kèm số liệu tiết kiệm 30% thời gian hậu kỳ để khách dễ trình duyệt.",
+      "Đề xuất buổi Demo ngắn 10 phút có cả quản lý tham gia để giải đáp trực tiếp."
+    ],
+    "next_question": "Để anh/chị dễ trình sếp, bên mình cần nhấn mạnh phần tối ưu chi phí hay phần tự động hóa báo cáo cho đội ngũ ạ?"
+  },
+  {
+    "id": "ngai_thao_tac",
+    "title": "Xử lý lo ngại: Sợ nhân viên ngại dùng / Khó thao tác",
+    "color": "cyan",
+    "keywords": [
+      "nhân viên ngại",
+      "ngại dùng",
+      "lười nhập",
+      "rườm rà",
+      "khó thao tác",
+      "không rành công nghệ",
+      "sale lớn tuổi",
+      "không quen dùng",
+      "mất công nhập",
+      "nhập tay nhiều"
+    ],
+    "bullet_points": [
+      "Không bắt nhân viên gõ tay nhiều: AI tự lắng nghe, bật thẻ gợi ý và tự viết tóm tắt sau cuộc gọi.",
+      "Nghe gọi trực tiếp bằng điện thoại quen thuộc qua Bluetooth HFP chỉ với 1 chạm.",
+      "Nhân sự mới làm quen giao diện 1 màn hình chỉ trong 15 phút và giảm áp lực khi gặp khách khó."
+    ],
+    "next_question": "Hiện các bạn sale bên mình có hay bỏ sót ghi chú hoặc mất nhiều thời gian viết báo cáo cuối ngày không ạ?"
+  },
+  {
+    "id": "do_chinh_xac_giong_noi",
+    "title": "Giải đáp kỹ thuật: Giọng vùng miền / Tiếng ồn / Độ trễ",
+    "color": "blue",
+    "keywords": [
+      "giọng miền",
+      "giọng địa phương",
+      "nói ngọng",
+      "tiếng ồn",
+      "văn phòng ồn",
+      "nghe nhầm",
+      "nhận diện chuẩn",
+      "có lag không",
+      "bị trễ",
+      "bluetooth ổn định"
+    ],
+    "bullet_points": [
+      "Bluetooth HFP thu trực tiếp luồng thoại điện thoại nên hạn chế tạp âm xung quanh phòng sale.",
+      "Lọc nhiễu Silero VAD kết hợp Hybrid RAG hai lớp (có dấu + không dấu) vẫn bắt đúng ý dù STT sai vài từ.",
+      "Hiển thị thẻ phản đối dưới 300ms và hỗ trợ chuyển linh hoạt giữa Web Speech, Groq Whisper hoặc Local AI."
+    ],
+    "next_question": "Đội tư vấn bên mình chủ yếu gọi trong văn phòng tập trung hay di chuyển ngoài thị trường nhiều hơn ạ?"
+  },
+  {
+    "id": "dung_thu_poc",
+    "title": "Đề xuất PoC: Khách muốn test thử trên dữ liệu thật",
+    "color": "emerald",
+    "keywords": [
+      "cho test",
+      "test thử",
+      "chạy thử",
+      "trải nghiệm thử",
+      "bản thử nghiệm",
+      "poc",
+      "thử 1 tuần",
+      "test thực tế",
+      "demo thử"
+    ],
+    "bullet_points": [
+      "Kích hoạt ngay bản trải nghiệm thực tế 14 ngày không ràng buộc hợp đồng để đội ngũ test trực tiếp.",
+      "Nạp thử danh sách khách hàng Excel hoặc test ngay chế độ Giả lập Demo trên trình duyệt trong 5 phút.",
+      "Đặt tiêu chí đo PoC rõ ràng: tốc độ gợi ý xử lý từ chối và tỷ lệ giảm thời gian báo cáo."
+    ],
+    "next_question": "Nếu chạy PoC tuần này, anh/chị muốn test trước với nhóm khoảng mấy bạn sale để đo hiệu quả rõ nhất ạ?"
+  },
+  {
+    "id": "tich_hop_he_thong",
+    "title": "Giải đáp kỹ thuật: Nối tổng đài / Đồng bộ CRM & Excel",
+    "color": "slate",
+    "keywords": [
+      "nối tổng đài",
+      "kết nối tổng đài",
+      "đồng bộ crm",
+      "xuất excel",
+      "đồng bộ excel",
+      "chuyển dữ liệu",
+      "lưu lịch sử gọi",
+      "kết nối phần mềm"
+    ],
+    "bullet_points": [
+      "Không bắt buộc thay tổng đài hiện tại: kết nối thẳng qua Bluetooth HFP hoặc ADB với điện thoại đang gọi.",
+      "Đồng bộ hai chiều SQLite WAL và file .xlsx giữ nguyên công thức, màu sắc và cấu trúc cột sẵn có.",
+      "Cung cấp sẵn JSON chuẩn hóa sau cuộc gọi để đẩy mượt sang CRM/ERP nội bộ qua API."
+    ],
+    "next_question": "Hiện đội ngũ bên mình đang quản lý danh sách khách hàng qua file Excel hay một phần mềm CRM cụ thể nào ạ?"
+  },
+  {
+    "id": "quy_mo_nho_dac_thu",
+    "title": "Tư vấn phù hợp: Team quy mô nhỏ / Ngành đặc thù",
+    "color": "violet",
+    "keywords": [
+      "ngành đặc thù",
+      "đặc thù",
+      "quy mô nhỏ",
+      "team nhỏ",
+      "ít nhân sự",
+      "ít người",
+      "bất động sản",
+      "nha khoa",
+      "thẩm mỹ",
+      "giáo dục",
+      "bảo hiểm"
+    ],
+    "bullet_points": [
+      "Kho tri thức RAG nạp trực tiếp từ kịch bản và FAQ riêng từng ngành nên tùy biến sát thực tế trong 30 phút.",
+      "Gói Starter thiết kế gọn cho nhóm từ 3–15 nhân sự, chi phí tối ưu theo số lượng user dùng thật.",
+      "Quản lý tự thêm hoặc sửa thẻ xử lý từ chối ngay trên giao diện mà không cần đội IT can thiệp."
+    ],
+    "next_question": "Với đặc thù sản phẩm bên mình, câu từ chối nào của khách hay làm các bạn sale bị khựng lại nhất ạ?"
+  },
+  {
+    "id": "hoan_sang_thang_sau",
+    "title": "Nuôi dưỡng lịch hẹn: Chờ tháng sau / Quý sau triển khai",
+    "color": "blue",
+    "keywords": [
+      "tháng sau",
+      "tháng tới",
+      "quý sau",
+      "sang năm",
+      "cuối năm",
+      "cuối quý",
+      "chưa tới kỳ",
+      "hết hợp đồng cũ",
+      "để tháng sau"
+    ],
+    "bullet_points": [
+      "Ghi nhận đúng mốc thời gian khách hẹn (tháng sau/quý tới) và lý do chờ kỳ ngân sách mới.",
+      "Không gọi thúc ép giữa chừng; xin phép gửi 1 tài liệu case study cùng ngành để giữ kết nối.",
+      "Đề xuất đặt lịch nhắc chạy thử trước kỳ ngân sách 2 tuần để sẵn sàng số liệu đánh giá."
+    ],
+    "next_question": "Dạ vậy khoảng đầu tháng tới em xin phép nhắn tin hỏi thăm và gửi trước bản cập nhật mới để bên mình tiện cân nhắc nhé?"
+  },
+  {
+    "id": "chot_lich_demo",
+    "title": "Tín hiệu chốt: Khách quan tâm / Hẹn Demo chi tiết",
+    "color": "emerald",
+    "keywords": [
+      "đặt lịch demo",
+      "hẹn demo",
+      "xem demo",
+      "nghe hay đấy",
+      "hợp lý đấy",
+      "gửi hợp đồng",
+      "triển khai luôn",
+      "hẹn lịch",
+      "chốt lịch",
+      "báo giá chi tiết"
+    ],
+    "bullet_points": [
+      "Nắm bắt ngay tín hiệu tích cực — đưa 2 khung giờ Demo 15 phút cụ thể để khách chọn nhanh.",
+      "Hỏi thành phần tham dự (Sale Lead / IT) và tình huống gọi khó nhất để chuẩn bị đúng dữ liệu Demo.",
+      "Gửi lịch hẹn kèm bản tóm tắt tính năng 1 trang ngay sau khi kết thúc cuộc gọi."
+    ],
+    "next_question": "Dạ vậy 9h30 sáng mai hay 14h30 chiều mai thuận tiện để em mở Demo 15 phút cùng team bên mình ạ?"
+  }
+]

@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <defs>
+    <linearGradient id="callBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0284c7"/>
+      <stop offset="55%" stop-color="#2563eb"/>
+      <stop offset="100%" stop-color="#4f46e5"/>
+    </linearGradient>
+    <linearGradient id="waveAccent" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#6ee7b7"/>
+      <stop offset="100%" stop-color="#10b981"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Rounded App Badge -->
+  <rect width="128" height="128" rx="28" fill="url(#callBg)"/>
+
+  <!-- Consulting Headset Band -->
+  <path
+    d="M28 66 C28 43 44 26 64 26 C84 26 100 43 100 66"
+    fill="none"
+    stroke="#ffffff"
+    stroke-width="10"
+    stroke-linecap="round"
+  />
+
+  <!-- Left & Right Earcups -->
+  <rect x="18" y="58" width="16" height="28" rx="8" fill="#ffffff"/>
+  <rect x="94" y="58" width="16" height="28" rx="8" fill="#ffffff"/>
+
+  <!-- Boom Microphone Arm + Capsule -->
+  <path
+    d="M98 82 C98 97 85 104 68 104"
+    fill="none"
+    stroke="#ffffff"
+    stroke-width="8"
+    stroke-linecap="round"
+  />
+  <rect x="52" y="97" width="20" height="13" rx="6.5" fill="#fde047"/>
+
+  <!-- Live Voice Wave Bars in Center -->
+  <rect x="47" y="57" width="6" height="18" rx="3" fill="url(#waveAccent)"/>
+  <rect x="61" y="48" width="6" height="36" rx="3" fill="#ffffff"/>
+  <rect x="75" y="55" width="6" height="22" rx="3" fill="url(#waveAccent)"/>
+</svg>

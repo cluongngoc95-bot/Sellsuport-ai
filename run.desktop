@@ -1,0 +1,9 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=Chạy Vietnamese Voice RAG Copilot
+Comment=Khởi động ứng dụng và mở giao diện trong trình duyệt
+Exec=sh -c "cd \"$(dirname -- \"$0\")\" && exec ./run.sh" %k
+Terminal=true
+Categories=Development;
+StartupNotify=true

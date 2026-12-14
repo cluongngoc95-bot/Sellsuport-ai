@@ -1,0 +1,4 @@
+# Optional heavyweight ML dependencies for live HuggingFace SentenceTransformer inference.
+# Install with: pip install -r backend/requirements-ml.txt
+sentence-transformers>=3.0.0
+torch>=2.3.0
